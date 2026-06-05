@@ -3,7 +3,6 @@
 ## Scope
 - `ZBankCreditCardService` handles application intake, card approval/issuance, and first-time PIN change.
 - `ZBankCreditRatingService` calculates and stores credit scores, then publishes the rating result back to the card service.
-- `ZBankNotificationService` is removed from the MVP because it is outside the current acceptance criteria.
 
 ## High-Level Design
 ```text
