@@ -7,7 +7,7 @@ This project was developed as part of the HCL Hackathon.
 
 🏆 Participated in the HCL Hackathon and developed a Credit Card Management System using a microservices architecture.
 
-Certificate: [View Certificate](assets/HCL_Hackathon_Certificate.pdf)
+Certificate: [View Certificate](assets/Zeel Patel_HCLTech-Certificate.pdf)
 
 # Z Bank Credit Card Management System
 
