@@ -1,6 +1,14 @@
 # HCL-Hackathon-Project
 HCL Hackathon project – Microservices-based Credit Card Management System using Java, Spring Boot, Kafka, Docker, and MySQL for automated credit scoring, card approval, and customer onboarding.
 
+## Hackathon Recognition
+
+This project was developed as part of the HCL Hackathon.
+
+🏆 Participated in the HCL Hackathon and developed a Credit Card Management System using a microservices architecture.
+
+Certificate: [View Certificate](assets/HCL_Hackathon_Certificate.pdf)
+
 # Z Bank Credit Card Management System
 
 A microservices-based Credit Card Management System developed during the HCL Hackathon to automate the end-to-end credit card onboarding process for Z Bank.
